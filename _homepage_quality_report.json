@@ -1,0 +1,15 @@
+{
+  "audience_mode": "production",
+  "qa_mode_enabled": false,
+  "test_view_switcher_enabled": false,
+  "home_shape_variant": "vertical",
+  "home_shape_variant_auto": "catalog",
+  "home_shape_hierarchy_viz": "hybrid",
+  "home_shape_selection_strategy": "shared-scorer",
+  "copy_policy": "polished",
+  "hero_title": "Why Spielberg Still Defines UFO Wonder",
+  "hero_description": "Steven Spielberg’s connection with UFOs is both cinematic and personal. He did not merely use flying saucers as science-fiction props; he helped turn modern screen aliens from monsters into figures of mystery, communication and emotional possibility.",
+  "weak_landing_copy": [
+    "unbalanced curly single quote in lead copy (0 opening, 1 closing)"
+  ]
+}

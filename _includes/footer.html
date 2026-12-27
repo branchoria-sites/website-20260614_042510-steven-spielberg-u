@@ -2,7 +2,7 @@
   <div class="container footer-inner">
     <div class="footer-grid">
       <section class="footer-brand" aria-label="Site summary">
-        <p class="footer-kicker">Topic guide</p>
+        <p class="footer-kicker">Guide</p>
         <p class="footer-title">Spielberg</p>
         <p class="footer-note">Start with the overview, then follow the sections that match your goal</p>
       </section>
@@ -10,10 +10,12 @@
         <p class="footer-heading">Navigate</p>
         <div class="footer-links">
           <a class="footer-link" href="{{ '/' | relative_url }}">Overview</a>
-          <a class="footer-link" href="{{ '/' | relative_url }}#browse-reports">Search pages</a>
+          <a class="footer-link" href="{{ '/' | relative_url }}#browse-reports">Browse pages</a>
+          <a class="footer-link" href="{{ '/contents/' | relative_url }}">Contents</a>
           <button class="footer-link footer-link-button" type="button" data-footer-back-to-top>Back to top</button>
         </div>
       </nav>
+{% unless page.home %}
       <section class="footer-group" aria-label="Main topic">
         <p class="footer-heading">Main topic</p>
         <p class="footer-copy">Start with the main overview, then explore the related pages.</p>
@@ -21,6 +23,7 @@
       <a class="footer-link" href="{{ '/steven-spielberg-and-ufos/' | relative_url }}">Why Spielberg Still Defines UFO Wonder</a>
         </div>
       </section>
+{% endunless %}
       <section class="footer-group" aria-label="How to use this site">
         <p class="footer-heading">Use this site</p>
         <p class="footer-copy">Start on the homepage. Use Search pages to search the collection, and open Topics or Outline when you want extra navigation.</p>
@@ -30,13 +33,13 @@
       <div class="footer-meta-left">
         <p>&copy; 2026 Branchoria. All rights reserved.</p>
         <p class="footer-meta-links">
-          <a class="footer-meta-link" href="https://branchoria.com/privacy-policy/">Privacy Policy</a> &middot;
-          <a class="footer-meta-link" href="https://branchoria.com/terms/">Terms</a> &middot;
-          <a class="footer-meta-link" href="https://branchoria.com/contact/">Contact</a> &middot;
-          <a class="footer-meta-link" href="https://branchoria.com/disclosure/">Affiliate &amp; AI Disclosure</a>
+          <a class="footer-meta-link" href="{{ '/about/' | relative_url }}">About</a> &middot;
+          <a class="footer-meta-link" href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a> &middot;
+          <a class="footer-meta-link" href="{{ '/terms/' | relative_url }}">Terms</a> &middot;
+          <a class="footer-meta-link" href="{{ '/disclosure/' | relative_url }}">Affiliate &amp; AI Disclosure</a>
         </p>
       </div>
-      <p>Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Branchoria a commission. <a class="footer-meta-link" href="https://branchoria.com/disclosure/">Learn more.</a></p>
+      <p>Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Branchoria a commission. <a class="footer-meta-link" href="{{ '/disclosure/' | relative_url }}" aria-label="Learn more. Affiliate &amp; AI Disclosure">Learn more.</a></p>
     </div>
   </div>
 </footer>

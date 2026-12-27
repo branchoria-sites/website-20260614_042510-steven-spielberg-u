@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 242,
+ "skipped": 0,
+ "skipped_page_ids": [],
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "steven_spielberg_and_53b32f_disclosure_day_retur_842eb0_wardex_contractor_se_178eef",
+   "title": "Wardex Contractor Se 178 Eef (Why Disclosure Day Matters for Spielberg) | Spielberg",
+   "char_count": 83,
+   "bound": 60,
+   "derived_serp_title": "Wardex Contractor Se 178 Eef (Why Disclosure Day",
+   "source_title": "Wardex Contractor Se 178 Eef (Why Disclosure Day Matters for Spielberg)",
+   "composed_title": "Wardex Contractor Se 178 Eef (Why Disclosure Day Matters for Spielberg) | Spielberg",
+   "suffix_overhead_chars": 12,
+   "page_title_budget": 48,
+   "composed_derived_serp_title": "Wardex Contractor Se 178 Eef (Why Disclosure Day | Spielberg",
+   "actionable": true,
+   "unsatisfiable": false,
+   "seo_title_set": true
+  },
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "steven_spielberg_and_53b32f_ufo_whistleblower_pl_221fcb_wardex_contractor_se_178eef",
+   "title": "Wardex Contractor Se 178 Eef (Why UFO Stories Now Need Whistleblowers) | Spielberg",
+   "char_count": 82,
+   "bound": 60,
+   "derived_serp_title": "Wardex Contractor Se 178 Eef (Why UFO Stories",
+   "source_title": "Wardex Contractor Se 178 Eef (Why UFO Stories Now Need Whistleblowers)",
+   "composed_title": "Wardex Contractor Se 178 Eef (Why UFO Stories Now Need Whistleblowers) | Spielberg",
+   "suffix_overhead_chars": 12,
+   "page_title_budget": 48,
+   "composed_derived_serp_title": "Wardex Contractor Se 178 Eef (Why UFO Stories | Spielberg",
+   "actionable": true,
+   "unsatisfiable": false,
+   "seo_title_set": true
+  }
+ ]
+}
